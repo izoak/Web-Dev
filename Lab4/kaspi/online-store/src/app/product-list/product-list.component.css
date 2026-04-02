@@ -1,0 +1,129 @@
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,.05);
+}
+.site-header .header-content {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+.site-header .logo {
+  height: 90px;
+  width: auto;
+  max-width: 200px; /* allow it to be wider */
+}
+.site-header .main-nav a {
+  margin-left: 20px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+.site-header .main-nav a:hover {
+  text-decoration: underline;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  margin-top: 10px;
+}
+.product-card {
+  width: 250px;
+  border: 1px solid #f0f0f0;
+  padding: 15px;
+  border-radius: 8px;
+  /* lighter shadow */
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  transition: transform .2s, box-shadow .2s;
+}
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0,0,0,.12);
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.product-card h3 {
+  font-size: 1.1rem;
+  margin: .5rem 0;
+}
+.product-card p {
+  flex-grow: 1;
+  font-size: .9rem;
+  color: #555;
+  margin-bottom: .5rem;
+}
+.price {
+  font-weight: bold;
+  margin: .5rem 0;
+}
+.rating {
+  margin: .5rem 0;
+}
+.rating .rating-value {
+  margin-left: 5px;
+  font-size: .9rem;
+  color: #333;
+}
+.buttons {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.buttons a,
+.buttons button {
+  flex: 1;
+  padding: 8px;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: .9rem;
+}
+.buttons .icon {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+.buttons button.telegram {
+  background: #0088cc;
+  padding: 4px;
+}
+.buttons button.whatsapp {
+  background: #25D366;
+  padding: 4px;
+}
+.buttons a {
+  background: #1773ff;
+  color: white;
+}
+.buttons button {
+  background: #ff3b3b; /* red accent for share buttons */
+  color: white;
+}
+.buttons button:last-child {
+  background: #25D366;
+}
+.buttons a:hover,
+.buttons button:hover {
+  opacity: .9;
+}
