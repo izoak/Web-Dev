@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pricing Layout</title>
+    <link rel="stylesheet" href="git.css">
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-container">
+        <nav class="nav-left">
+            <a href="#" class="logo">
+                <svg height="32" viewBox="0 0 16 16" width="32" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 01-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 010 8c0-4.42 3.58-8 8-8Z"></path></svg>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#">Platform ▾</a></li>
+                <li><a href="#">Solutions ▾</a></li>
+                <li><a href="#">Resources ▾</a></li>
+                <li><a href="#">Open Source ▾</a></li>
+                <li><a href="#">Enterprise ▾</a></li>
+                <li><a href="#">Pricing</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <div class="search-container">
+                <input type="text" placeholder="Search or jump to..." class="search-input">
+                <span class="search-slash">/</span>
+            </div>
+            <a href="#" class="btn-login">Sign in</a>
+            <a href="#" class="btn-signup">Sign up</a>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <section class="hero">
+            <h1>Try the Copilot-powered platform</h1>
+            <p>We get it, there's a lot you can do with GitHub. That's why we've packed all of it into a single risk-free trial that includes GitHub Enterprise, Copilot, and Advanced Security.</p>
+            <button class="btn-hero">Start free for 30 days</button>
+        </section>
+
+        <section class="pricing-grid">
+            <div class="price-card">
+                <div class="card-header">
+                    <h2>Free</h2>
+                    <p>The basics for individuals and organizations</p>
+                </div>
+                <div class="price">
+                    <span>$</span>0 <span>USD per user/month</span>
+                </div>
+                <button class="btn-outline">Join for free</button>
+                <ul class="feature-list">
+                    <li>Unlimited public/private repositories</li>
+                    <li>Dependabot security and version updates</li>
+                    <li>2,000 CI/CD minutes/month</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <div class="card-header">
+                    <h2>Team</h2>
+                    <p>Advanced collaboration for individuals and organizations</p>
+                </div>
+                <div class="price">
+                    <span>$</span>4 <span>USD per user/month</span>
+                </div>
+                <button class="btn-dark">Continue with Team</button>
+                <ul class="feature-list">
+                    <li>Access to GitHub Codespaces</li>
+                    <li>Repository rules</li>
+                    <li>Multiple reviewers in pull requests</li>
+                </ul>
+            </div>
+
+            <div class="price-card recommended">
+                <div class="badge">RECOMMENDED</div>
+                <div class="card-header">
+                    <h2>Enterprise</h2>
+                    <p>Security, compliance, and flexible deployment</p>
+                </div>
+                <div class="price">
+                    <span>$</span>21 <span>USD per user/month</span>
+                </div>
+                <div class="btn-group">
+                    <button class="btn-dark">Start a free trial</button>
+                    <button class="btn-outline">Contact Sales</button>
+                </div>
+                <ul class="feature-list">
+                    <li>Enterprise Managed Users</li>
+                    <li>User provisioning through SCIM</li>
+                    <li>Audit Log API</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="addons-section">
+            <p class="addons-label">FEATURED ADD-ONS</p>
+            <div class="addons-grid">
+                <div class="addon-item">GitHub Copilot Access</div>
+                <div class="addon-item">GitHub Codespaces Access</div>
+                <div class="addon-item">Advanced Security</div>
+                <div class="addon-item">Large File Storage</div>
+                <div class="addon-item">GitHub Actions Minutes</div>
+                <div class="addon-item">GitHub Packages Storage</div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.container {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 40px 20px;
+}
+
+
+.showcase {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.showcase-content {
+    max-width: 450px;
+    text-align: left; 
+}
+
+.inst-logo {
+    width: 60px;
+    height: auto;
+    margin-bottom: 25px;
+    display: block; 
+}
+
+.showcase h1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    color: #262626;
+}
+
+.showcase h1 span {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.collage-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+
+.auth-box {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.login-container {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    background-color: #fafafa;
+    font-size: 14px;
+    outline: none;
+}
+
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b2dffc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.forgot-password {
+    text-align: center;
+    margin: 15px 0 25px;
+}
+
+.forgot-password a {
+    text-decoration: none;
+    color: #00376b;
+    font-size: 12px;
+}
+
+
+.btn-fb, .btn-signup {
+    width: 100%;
+    padding: 11px;
+    background: white;
+    border: 1px solid #dbdbdb;
+    border-radius: 30px; 
+    font-weight: 600;
+    color: #00376b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.btn-fb img {
+    display: inline-block;
+}
+
+
+.meta-footer {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.main-footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #737373;
+    border-top: 1px solid #dbdbdb;
+    margin-top: auto;
+}
+
+.main-footer nav {
+    margin-bottom: 10px;
+}
+
+.main-footer a {
+    text-decoration: none;
+    color: #737373;
+    margin: 0 10px;
+}
